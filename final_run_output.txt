@@ -1,0 +1,31 @@
+[
+  {
+    "file": "GUILLERMO_REYES_v_LIONEL_FRANCOIS_et_al_EXHIBIT_S__XX.pdf",
+    "status": "success",
+    "extracted": {
+      "client_name": "GUILLERMO REYES",
+      "client_first_name": "GUILLERMO",
+      "client_last_name": "REYES",
+      "client_gender": "male",
+      "client_address": "195 ILLINOIS AVE, PATERSON, NJ 07503",
+      "client_dob": "1994-06-21",
+      "defendant_name": "LIONEL FRANCOIS",
+      "defendant_first_name": "LIONEL",
+      "defendant_last_name": "FRANCOIS",
+      "defendant_address": "104-28 117 STREET, QUEENS, NY 11419",
+      "date_of_accident": "2018-12-06",
+      "time_of_accident": "14:20",
+      "day_of_week": "THURSDAY",
+      "accident_location": "FLATBUSH AVENUE AND PLAZA STREET EAST, BROOKLYN, NY",
+      "city": "BROOKLYN",
+      "state": "NEW YORK",
+      "state_code": "NY",
+      "client_vehicle_plate": "XCGY85",
+      "client_vehicle_description": "2010 FREIGHTLINER BOX TRUCK"
+    },
+    "matter_id": 1767162683,
+    "contact_id": 2344785053,
+    "retainer_path": "/Users/cvk/Downloads/carl/md-cv/applications/022526_Swans_Hackathon/swans-automation/output/GUILLERMO_REYES_v_LIONEL_FRANCOIS_et_al_EXHIBIT_S__XX_retainer_agreement.md",
+    "email_path": "/Users/cvk/Downloads/carl/md-cv/applications/022526_Swans_Hackathon/swans-automation/output/GUILLERMO_REYES_v_LIONEL_FRANCOIS_et_al_EXHIBIT_S__XX_client_email.txt"
+  }
+]

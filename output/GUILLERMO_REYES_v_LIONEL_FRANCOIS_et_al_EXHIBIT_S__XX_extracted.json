@@ -1,0 +1,21 @@
+{
+  "client_name": "GUILLERMO REYES",
+  "client_first_name": "GUILLERMO",
+  "client_last_name": "REYES",
+  "client_gender": "male",
+  "client_address": "195 ILLINOIS AVE, PATERSON, NJ 07503",
+  "client_dob": "1994-06-21",
+  "defendant_name": "LIONEL FRANCOIS",
+  "defendant_first_name": "LIONEL",
+  "defendant_last_name": "FRANCOIS",
+  "defendant_address": "104-28 117 STREET, QUEENS, NY 11419",
+  "date_of_accident": "2018-12-06",
+  "time_of_accident": "14:20",
+  "day_of_week": "THURSDAY",
+  "accident_location": "FLATBUSH AVENUE AND PLAZA STREET EAST, BROOKLYN, NY",
+  "city": "BROOKLYN",
+  "state": "NEW YORK",
+  "state_code": "NY",
+  "client_vehicle_plate": "XCGY85",
+  "client_vehicle_description": "2010 FREIGHTLINER BOX TRUCK"
+}

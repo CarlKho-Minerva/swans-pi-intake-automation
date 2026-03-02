@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.backup
+.env.fixed
+.clio_tokens.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Debug/test scripts
+debug_upload.py
+test_upload.py
+test_gemini.py
+oldai-output.md
+
+# Node (leftover)
+node_modules/
+package.json
+package-lock.json
